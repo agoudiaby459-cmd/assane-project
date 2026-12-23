@@ -1,0 +1,7 @@
+{
+  "appId": "com.assanemedia.grabber.pro",
+  "appName": "Assane Media Grabber Pro",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "plugins": {}
+}
